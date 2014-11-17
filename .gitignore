@@ -22,3 +22,5 @@ rpms/python-vsc-packages-*/vsc/__init__.py
 MANIFEST
 dist/
 build/
+config.bat
+node_modules
